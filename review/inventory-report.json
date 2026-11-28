@@ -5,10 +5,10 @@
   "meta_snapshot_supplied": false,
   "native_product_count": 190,
   "feed_product_count": 150,
-  "one_available_variant_count": 79,
-  "multiple_available_variants_count": 71,
-  "one_available_size_count": 80,
-  "multiple_available_sizes_count": 70,
+  "one_available_variant_count": 80,
+  "multiple_available_variants_count": 70,
+  "one_available_size_count": 81,
+  "multiple_available_sizes_count": 69,
   "issues": [],
   "products": [
     {
@@ -2505,7 +2505,7 @@
       "available_variants": [
         {
           "variant_id": "5935",
-          "quantity": "1",
+          "quantity": "2",
           "parameters": {
             "Размер": "S"
           }
@@ -3501,10 +3501,9 @@
     },
     {
       "product_id": "768",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "L",
         "M"
       ],
       "available_variants": [
@@ -3513,13 +3512,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "M"
-          }
-        },
-        {
-          "variant_id": "7197",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "L"
           }
         }
       ],
@@ -3797,7 +3789,7 @@
         },
         {
           "variant_id": "7655",
-          "quantity": "1",
+          "quantity": "2",
           "parameters": {
             "Размер": "4-5 години"
           }
@@ -3820,9 +3812,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-11-28T16:53:24.567417+00:00",
+  "checked_at_utc": "2026-11-28T23:40:39.273356+00:00",
   "source_sha256": {
-    "native": "c9424f5ac75fdfe3d681532fdad38dc08ebad5bc6c5d357e11bf8ba162a934bf",
-    "facebook": "727185ba15666ff270ba98bc69afb5e71e4db38cfa5c43e5c9ca708d625d4cbc"
+    "native": "97b6786eba237d90cb02070f86d28bc8be9d0c07f798d7adfc0e45bb7861205c",
+    "facebook": "1370041d0e2a0519b9305aa53a2bd231eab846564984836bdc06271af26aec21"
   }
 }
