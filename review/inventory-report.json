@@ -3,11 +3,11 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 189,
-  "feed_product_count": 149,
-  "one_available_variant_count": 79,
+  "native_product_count": 188,
+  "feed_product_count": 148,
+  "one_available_variant_count": 78,
   "multiple_available_variants_count": 70,
-  "one_available_size_count": 80,
+  "one_available_size_count": 79,
   "multiple_available_sizes_count": 69,
   "issues": [],
   "products": [
@@ -2132,24 +2132,6 @@
       "effective_price_eur": "12.60"
     },
     {
-      "product_id": "416",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "S"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "4712",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "S"
-          }
-        }
-      ],
-      "effective_price_eur": "48.54"
-    },
-    {
       "product_id": "466",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -3794,9 +3776,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-11-29T07:26:46.890338+00:00",
+  "checked_at_utc": "2026-11-29T16:56:49.107197+00:00",
   "source_sha256": {
-    "native": "7cbcbd9daf69f073edeb6f0288e52ee96a57d7b4a12f39398846998cc0e70e44",
-    "facebook": "37086c1ba5e3fb7b1a29f2cbc2cfd77e5bc3b378484080105118ae8850471caf"
+    "native": "446964c72c75d4c08e164a3e7604c46d27d4da2b761c912b69f38e667783090c",
+    "facebook": "0decb088637791bdf2cfbd51dc66f2b029218e0af41e69aa7583d3587ea8a508"
   }
 }
