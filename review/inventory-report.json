@@ -3,12 +3,12 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 188,
-  "feed_product_count": 148,
-  "one_available_variant_count": 78,
-  "multiple_available_variants_count": 70,
-  "one_available_size_count": 79,
-  "multiple_available_sizes_count": 69,
+  "native_product_count": 186,
+  "feed_product_count": 146,
+  "one_available_variant_count": 77,
+  "multiple_available_variants_count": 69,
+  "one_available_size_count": 78,
+  "multiple_available_sizes_count": 68,
   "issues": [],
   "products": [
     {
@@ -1504,7 +1504,7 @@
       "available_variants": [
         {
           "variant_id": "2285",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "S"
           }
@@ -1789,25 +1789,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "S"
-          }
-        }
-      ],
-      "effective_price_eur": "25.00"
-    },
-    {
-      "product_id": "308",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "S"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "2803",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "S",
-            "Цвят": "Тъмносин"
           }
         }
       ],
@@ -2781,20 +2762,12 @@
     },
     {
       "product_id": "613",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "4-5 години",
         "5-6 години"
       ],
       "available_variants": [
-        {
-          "variant_id": "6404",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "4-5 години"
-          }
-        },
         {
           "variant_id": "6407",
           "quantity": "1",
@@ -3464,24 +3437,6 @@
       "effective_price_eur": "32.00"
     },
     {
-      "product_id": "768",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "M"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "7194",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "M"
-          }
-        }
-      ],
-      "effective_price_eur": "80.00"
-    },
-    {
       "product_id": "769",
       "available_variant_count": 2,
       "available_size_count": 2,
@@ -3776,9 +3731,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-11-29T16:56:49.107197+00:00",
+  "checked_at_utc": "2026-11-30T00:15:21.658736+00:00",
   "source_sha256": {
-    "native": "446964c72c75d4c08e164a3e7604c46d27d4da2b761c912b69f38e667783090c",
-    "facebook": "0decb088637791bdf2cfbd51dc66f2b029218e0af41e69aa7583d3587ea8a508"
+    "native": "1ac0f270b87d601ef899f1442bc138e8a4f7e112e2bdc0cb3bcc91124ccd8be9",
+    "facebook": "2f008ec688b01748c4d8a3d92ab08429bdace17c31bef304909ca2374c6a41ce"
   }
 }
