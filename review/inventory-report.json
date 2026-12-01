@@ -5,10 +5,10 @@
   "meta_snapshot_supplied": false,
   "native_product_count": 186,
   "feed_product_count": 146,
-  "one_available_variant_count": 78,
-  "multiple_available_variants_count": 68,
-  "one_available_size_count": 79,
-  "multiple_available_sizes_count": 67,
+  "one_available_variant_count": 79,
+  "multiple_available_variants_count": 67,
+  "one_available_size_count": 80,
+  "multiple_available_sizes_count": 66,
   "issues": [],
   "products": [
     {
@@ -2511,7 +2511,7 @@
       "available_variants": [
         {
           "variant_id": "5964",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "7-8 години"
           }
@@ -2525,7 +2525,7 @@
         },
         {
           "variant_id": "5973",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "13-14 години"
           }
@@ -2944,14 +2944,13 @@
     },
     {
       "product_id": "646",
-      "available_variant_count": 5,
-      "available_size_count": 5,
+      "available_variant_count": 4,
+      "available_size_count": 4,
       "available_sizes": [
         "3-4 години",
         "4-5 години",
         "5-6 години",
-        "6-7 години",
-        "7-8 години"
+        "6-7 години"
       ],
       "available_variants": [
         {
@@ -2977,16 +2976,9 @@
         },
         {
           "variant_id": "6673",
-          "quantity": "3",
+          "quantity": "2",
           "parameters": {
             "Размер": "6-7 години"
-          }
-        },
-        {
-          "variant_id": "6676",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "7-8 години"
           }
         }
       ],
@@ -3106,10 +3098,9 @@
     },
     {
       "product_id": "714",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "M",
         "S"
       ],
       "available_variants": [
@@ -3118,13 +3109,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "S"
-          }
-        },
-        {
-          "variant_id": "7026",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "M"
           }
         }
       ],
@@ -3723,9 +3707,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-11-30T23:24:55.102750+00:00",
+  "checked_at_utc": "2026-12-01T16:05:16.712524+00:00",
   "source_sha256": {
-    "native": "e0bb7e332acfe477831e822f8f7978c751d48457434e273660aa22722514674f",
-    "facebook": "cd893b42b42664d7f5d9353da3315cccb5a8f61ef257ef5a55ebafa3588acc5b"
+    "native": "42ee760af05aa20156a84e34720e7474d7acb76977272717bbe95a0477d299de",
+    "facebook": "aca92205554988c1cd62fc8ca683da696c1afc98a6b1f19464c60e9c7b7362d2"
   }
 }
