@@ -674,7 +674,7 @@
       "available_variants": [
         {
           "variant_id": "1455",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "S",
             "Цвят": "Шампанско"
@@ -1008,7 +1008,7 @@
         },
         {
           "variant_id": "2116",
-          "quantity": "3",
+          "quantity": "2",
           "parameters": {
             "Размер": "M"
           }
@@ -3577,9 +3577,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-03T16:35:07.274527+00:00",
+  "checked_at_utc": "2026-12-04T09:41:20.472022+00:00",
   "source_sha256": {
-    "native": "dbe5e9d90ea2454e68461807932b2c3babc1073858d9455572c37c3cc2c386fc",
-    "facebook": "e5585aa4235f67d8c3e4f970c9e1334ac22e812991be9afbab06d859fdb52c60"
+    "native": "aedeef46660fac5e29c56472e3bc04564ab4835c69e18821a8e6a28590744cc9",
+    "facebook": "ca3dd3844e761f0223fdbfff0d669cd47904e186cd8f13b31cda2256e5a6a52c"
   }
 }
