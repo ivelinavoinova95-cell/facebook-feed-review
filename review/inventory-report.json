@@ -2744,7 +2744,7 @@
         },
         {
           "variant_id": "6440",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "5-6 години"
           }
@@ -3561,9 +3561,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-04T19:03:49.515083+00:00",
+  "checked_at_utc": "2026-12-05T02:26:58.826308+00:00",
   "source_sha256": {
-    "native": "ae37e80d49c6edde4cdda5222379bc010a2d46f2daaed369ef38fbe5f757a38d",
+    "native": "1716b56e98ddcac62aaf5e6ff43976edd27f77156cd8430233d34b577fc5cda5",
     "facebook": "9398912ffb3821a76943e8c5d0fb35430c0fee9c8dc4b93d83aa4ef7007bc238"
   }
 }
