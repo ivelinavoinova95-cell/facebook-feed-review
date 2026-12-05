@@ -5,10 +5,10 @@
   "meta_snapshot_supplied": false,
   "native_product_count": 181,
   "feed_product_count": 141,
-  "one_available_variant_count": 75,
-  "multiple_available_variants_count": 66,
-  "one_available_size_count": 76,
-  "multiple_available_sizes_count": 65,
+  "one_available_variant_count": 76,
+  "multiple_available_variants_count": 65,
+  "one_available_size_count": 77,
+  "multiple_available_sizes_count": 64,
   "issues": [],
   "products": [
     {
@@ -2720,12 +2720,11 @@
     },
     {
       "product_id": "619",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
         "3-4 години",
-        "4-5 години",
-        "5-6 години"
+        "4-5 години"
       ],
       "available_variants": [
         {
@@ -2740,13 +2739,6 @@
           "quantity": "2",
           "parameters": {
             "Размер": "4-5 години"
-          }
-        },
-        {
-          "variant_id": "6440",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "5-6 години"
           }
         }
       ],
@@ -3400,10 +3392,9 @@
     },
     {
       "product_id": "792",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "18 месеца",
         "6 месеца"
       ],
       "available_variants": [
@@ -3412,13 +3403,6 @@
           "quantity": "2",
           "parameters": {
             "Размер": "6 месеца"
-          }
-        },
-        {
-          "variant_id": "7427",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "18 месеца"
           }
         }
       ],
@@ -3553,9 +3537,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-05T13:20:36.136563+00:00",
+  "checked_at_utc": "2026-12-05T21:53:47.212701+00:00",
   "source_sha256": {
-    "native": "bc3b8a45f6bf762a9696a342f7eae0ed92c76e4195027ca3fd3950d9bb23e2f2",
+    "native": "2feb4bf3885e95f8d8cdef6f6fdba545705e85c8baeb51dc21517783e259840f",
     "facebook": "9398912ffb3821a76943e8c5d0fb35430c0fee9c8dc4b93d83aa4ef7007bc238"
   }
 }
