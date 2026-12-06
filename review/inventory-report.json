@@ -3,12 +3,12 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 179,
-  "feed_product_count": 138,
+  "native_product_count": 177,
+  "feed_product_count": 137,
   "one_available_variant_count": 73,
-  "multiple_available_variants_count": 65,
+  "multiple_available_variants_count": 64,
   "one_available_size_count": 74,
-  "multiple_available_sizes_count": 64,
+  "multiple_available_sizes_count": 63,
   "issues": [],
   "products": [
     {
@@ -2665,24 +2665,6 @@
       "effective_price_eur": "18.90"
     },
     {
-      "product_id": "613",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "5-6 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "6407",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "5-6 години"
-          }
-        }
-      ],
-      "effective_price_eur": "24.00"
-    },
-    {
       "product_id": "619",
       "available_variant_count": 2,
       "available_size_count": 2,
@@ -2988,20 +2970,12 @@
     },
     {
       "product_id": "720",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "L",
-        "M"
+        "L"
       ],
       "available_variants": [
-        {
-          "variant_id": "7044",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "M"
-          }
-        },
         {
           "variant_id": "7047",
           "quantity": "2",
@@ -3483,9 +3457,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-06T13:29:31.611139+00:00",
+  "checked_at_utc": "2026-12-06T21:52:55.058260+00:00",
   "source_sha256": {
-    "native": "b52fe26d8a9250cd822c74a9cee9f14f5ac71d706a8eb98cfaca83546793bd07",
-    "facebook": "71a975c66d0ef6bbe744bb496323015458df507c1eb38a5649f8efa70a9efc86"
+    "native": "1cf0d7150c3c065dbba5aa08e526c5a04f0077cfd33e347ef214333311733883",
+    "facebook": "f0cae0994bb5d298bd047ba01082ed17249cc7a82eeb44498820329092772269"
   }
 }
