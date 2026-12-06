@@ -4,10 +4,10 @@
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
   "native_product_count": 181,
-  "feed_product_count": 141,
-  "one_available_variant_count": 76,
+  "feed_product_count": 140,
+  "one_available_variant_count": 75,
   "multiple_available_variants_count": 65,
-  "one_available_size_count": 77,
+  "one_available_size_count": 76,
   "multiple_available_sizes_count": 64,
   "issues": [],
   "products": [
@@ -2665,24 +2665,6 @@
       "effective_price_eur": "18.60"
     },
     {
-      "product_id": "598",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "2-3 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "6233",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "2-3 години"
-          }
-        }
-      ],
-      "effective_price_eur": "18.90"
-    },
-    {
       "product_id": "599",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -3537,9 +3519,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-05T21:53:47.212701+00:00",
+  "checked_at_utc": "2026-12-06T03:15:23.478762+00:00",
   "source_sha256": {
     "native": "2feb4bf3885e95f8d8cdef6f6fdba545705e85c8baeb51dc21517783e259840f",
-    "facebook": "9398912ffb3821a76943e8c5d0fb35430c0fee9c8dc4b93d83aa4ef7007bc238"
+    "facebook": "1df1a9a1b3d39a3a9e2af0e6ce98dfdfd3fb8d4ee9b780c3ffc734265bc12c3a"
   }
 }
