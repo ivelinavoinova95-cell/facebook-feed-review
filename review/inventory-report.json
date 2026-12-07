@@ -3,11 +3,11 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 177,
-  "feed_product_count": 137,
-  "one_available_variant_count": 73,
+  "native_product_count": 176,
+  "feed_product_count": 136,
+  "one_available_variant_count": 72,
   "multiple_available_variants_count": 64,
-  "one_available_size_count": 74,
+  "one_available_size_count": 73,
   "multiple_available_sizes_count": 63,
   "issues": [],
   "products": [
@@ -690,7 +690,7 @@
         },
         {
           "variant_id": "1459",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "L",
             "Цвят": "Шампанско"
@@ -2069,24 +2069,6 @@
       "effective_price_eur": "12.60"
     },
     {
-      "product_id": "416",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "XL"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "4721",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "XL"
-          }
-        }
-      ],
-      "effective_price_eur": "48.54"
-    },
-    {
       "product_id": "466",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -3277,7 +3259,7 @@
         },
         {
           "variant_id": "7333",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "5-6 години"
           }
@@ -3416,12 +3398,11 @@
     },
     {
       "product_id": "821",
-      "available_variant_count": 4,
-      "available_size_count": 4,
+      "available_variant_count": 3,
+      "available_size_count": 3,
       "available_sizes": [
         "3-4 години",
         "4-5 години",
-        "5-6 години",
         "9-10 години"
       ],
       "available_variants": [
@@ -3440,13 +3421,6 @@
           }
         },
         {
-          "variant_id": "7658",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "5-6 години"
-          }
-        },
-        {
           "variant_id": "7664",
           "quantity": "1",
           "parameters": {
@@ -3457,9 +3431,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-07T03:30:33.830952+00:00",
+  "checked_at_utc": "2026-12-07T15:20:45.362726+00:00",
   "source_sha256": {
-    "native": "1cf0d7150c3c065dbba5aa08e526c5a04f0077cfd33e347ef214333311733883",
-    "facebook": "f0cae0994bb5d298bd047ba01082ed17249cc7a82eeb44498820329092772269"
+    "native": "83f1f5a254cd257f3f085f8a3912bdf1205b0f502c54f1c2b85507201b677c0f",
+    "facebook": "4abc4325e31a98abf5973ea25f40b9a562d9c0ff4b48e3f69a0173d2e18ab365"
   }
 }
