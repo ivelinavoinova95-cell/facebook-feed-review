@@ -3,11 +3,11 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 195,
-  "feed_product_count": 154,
-  "one_available_variant_count": 85,
+  "native_product_count": 193,
+  "feed_product_count": 153,
+  "one_available_variant_count": 84,
   "multiple_available_variants_count": 69,
-  "one_available_size_count": 86,
+  "one_available_size_count": 85,
   "multiple_available_sizes_count": 68,
   "issues": [],
   "products": [
@@ -692,7 +692,7 @@
       "available_variants": [
         {
           "variant_id": "1455",
-          "quantity": "3",
+          "quantity": "2",
           "parameters": {
             "Размер": "S",
             "Цвят": "Шампанско"
@@ -3174,24 +3174,6 @@
       "effective_price_eur": "35.00"
     },
     {
-      "product_id": "711",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "L"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "7014",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "L"
-          }
-        }
-      ],
-      "effective_price_eur": "24.00"
-    },
-    {
       "product_id": "714",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -3737,12 +3719,11 @@
     },
     {
       "product_id": "820",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
         "4-5 години",
-        "7-8 години",
-        "9-10 години"
+        "7-8 години"
       ],
       "available_variants": [
         {
@@ -3757,13 +3738,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "7-8 години"
-          }
-        },
-        {
-          "variant_id": "7651",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "9-10 години"
           }
         }
       ],
@@ -3804,9 +3778,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-08T18:25:23.815543+00:00",
+  "checked_at_utc": "2026-12-09T04:47:36.893832+00:00",
   "source_sha256": {
-    "native": "ccf145cbfbdb9331f5f4cf23c671b38326f2174aae6a516fd495e9951663b376",
-    "facebook": "561f39f58cbe304d082c3846c2ef3ec5df39b7bd26d1d7d6a5316fd71d12e67e"
+    "native": "d4cb28ca9af160147f7b44a1b2d213e0a0f6398e8ac90b43a4865fdc981726ab",
+    "facebook": "b08f8d0dfc3d0e52907ef5f4663cd4ccc2dddce5e72f858faa6eaa16cf74e680"
   }
 }
