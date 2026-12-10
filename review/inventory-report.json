@@ -3,18 +3,13 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 192,
-  "feed_product_count": 150,
-  "one_available_variant_count": 83,
-  "multiple_available_variants_count": 67,
-  "one_available_size_count": 84,
-  "multiple_available_sizes_count": 66,
-  "issues": [
-    {
-      "product_id": "797",
-      "reason": "native_feed_effective_price_mismatch"
-    }
-  ],
+  "native_product_count": 188,
+  "feed_product_count": 148,
+  "one_available_variant_count": 82,
+  "multiple_available_variants_count": 66,
+  "one_available_size_count": 83,
+  "multiple_available_sizes_count": 65,
+  "issues": [],
   "products": [
     {
       "product_id": "3",
@@ -705,7 +700,7 @@
         },
         {
           "variant_id": "1457",
-          "quantity": "3",
+          "quantity": "2",
           "parameters": {
             "Размер": "M",
             "Цвят": "Шампанско"
@@ -2472,7 +2467,7 @@
           }
         }
       ],
-      "effective_price_eur": "18.66"
+      "effective_price_eur": "28.66"
     },
     {
       "product_id": "557",
@@ -2506,7 +2501,7 @@
           }
         }
       ],
-      "effective_price_eur": "24.00"
+      "effective_price_eur": "34.00"
     },
     {
       "product_id": "558",
@@ -2540,7 +2535,7 @@
           }
         }
       ],
-      "effective_price_eur": "34.00"
+      "effective_price_eur": "38.40"
     },
     {
       "product_id": "561",
@@ -2574,7 +2569,7 @@
           }
         }
       ],
-      "effective_price_eur": "32.40"
+      "effective_price_eur": "38.40"
     },
     {
       "product_id": "564",
@@ -2608,7 +2603,7 @@
           }
         }
       ],
-      "effective_price_eur": "32.40"
+      "effective_price_eur": "38.40"
     },
     {
       "product_id": "565",
@@ -2687,24 +2682,6 @@
         }
       ],
       "effective_price_eur": "39.90"
-    },
-    {
-      "product_id": "578",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "14-15 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "6071",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "14-15 години"
-          }
-        }
-      ],
-      "effective_price_eur": "32.00"
     },
     {
       "product_id": "588",
@@ -2832,11 +2809,10 @@
     },
     {
       "product_id": "613",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "3-4 години",
-        "9-10 години"
+        "3-4 години"
       ],
       "available_variants": [
         {
@@ -2844,13 +2820,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "3-4 години"
-          }
-        },
-        {
-          "variant_id": "6413",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "9-10 години"
           }
         }
       ],
@@ -2980,24 +2949,6 @@
         },
         {
           "variant_id": "6637",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "15-16 години"
-          }
-        }
-      ],
-      "effective_price_eur": "31.87"
-    },
-    {
-      "product_id": "645",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "15-16 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "6663",
           "quantity": "1",
           "parameters": {
             "Размер": "15-16 години"
@@ -3713,9 +3664,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-09T20:57:50.200818+00:00",
+  "checked_at_utc": "2026-12-10T10:24:46.739429+00:00",
   "source_sha256": {
-    "native": "3e0695ff4f36d64db36083c2fb282d33d13a8eeab0bccf4a96587995c2047ac5",
-    "facebook": "f9550d692372123fa47f420cff42f3b00538cee5b71bdc80662a43378b72176b"
+    "native": "417179722cce32db8b65106a3c35ba072c7f3b0f384d484d45f36d27d9bdfa19",
+    "facebook": "712e5ecae78882ab607579e3d1b3c13b3a12e3618627f2fff254ab6be3fca51b"
   }
 }
