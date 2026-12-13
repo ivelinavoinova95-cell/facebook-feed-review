@@ -5,10 +5,10 @@
   "meta_snapshot_supplied": false,
   "native_product_count": 183,
   "feed_product_count": 143,
-  "one_available_variant_count": 79,
-  "multiple_available_variants_count": 64,
-  "one_available_size_count": 80,
-  "multiple_available_sizes_count": 63,
+  "one_available_variant_count": 80,
+  "multiple_available_variants_count": 63,
+  "one_available_size_count": 81,
+  "multiple_available_sizes_count": 62,
   "issues": [],
   "products": [
     {
@@ -691,7 +691,7 @@
       "available_variants": [
         {
           "variant_id": "1455",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "S",
             "Цвят": "Шампанско"
@@ -999,7 +999,7 @@
         },
         {
           "variant_id": "2116",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "M"
           }
@@ -2922,11 +2922,10 @@
     },
     {
       "product_id": "648",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "3-4 години",
-        "4-5 години"
+        "3-4 години"
       ],
       "available_variants": [
         {
@@ -2934,13 +2933,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "3-4 години"
-          }
-        },
-        {
-          "variant_id": "6681",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "4-5 години"
           }
         }
       ],
@@ -3517,9 +3509,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-12T14:47:57.073020+00:00",
+  "checked_at_utc": "2026-12-13T06:25:57.440868+00:00",
   "source_sha256": {
-    "native": "e5fff987e3375f90f5e395dab00492580ec80675e246d3da6ec3d37f31490d7e",
-    "facebook": "6cc30817a06ae72f7c14464bbab8e57a9dc9270c8e93e6829f2969b512c1ac76"
+    "native": "587a41655f93f7d20dd06048e0ac4616fc951b662584bc2c1ed38cc18f848646",
+    "facebook": "31c296de675d0767a1943827a2ece3c235963dfb977df94671abe70564b2a9ae"
   }
 }

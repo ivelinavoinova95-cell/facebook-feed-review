@@ -2497,7 +2497,7 @@
 <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
 <g:inventory>1</g:inventory>
 <g:custom_label_0 />
-<g:custom_label_1>featured</g:custom_label_1>
+<g:custom_label_1 />
 <g:custom_label_2>sale</g:custom_label_2>
 <g:custom_label_3>38,90 EUR (редовна цена 42,90 EUR)</g:custom_label_3>
 </item>
@@ -2580,7 +2580,7 @@
 <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
 <g:inventory>2</g:inventory>
 <g:custom_label_0>new</g:custom_label_0>
-<g:custom_label_1>featured</g:custom_label_1>
+<g:custom_label_1 />
 <g:custom_label_2>sale</g:custom_label_2>
 <g:custom_label_3>28,66 EUR (редовна цена 34,00 EUR)</g:custom_label_3>
 </item>
@@ -2610,7 +2610,7 @@
 <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
 <g:inventory>2</g:inventory>
 <g:custom_label_0>new</g:custom_label_0>
-<g:custom_label_1>featured</g:custom_label_1>
+<g:custom_label_1 />
 <g:custom_label_2 />
 <g:custom_label_3>34,00 EUR</g:custom_label_3>
 </item>
@@ -2639,7 +2639,7 @@
 <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
 <g:inventory>2</g:inventory>
 <g:custom_label_0>new</g:custom_label_0>
-<g:custom_label_1>featured</g:custom_label_1>
+<g:custom_label_1 />
 <g:custom_label_2 />
 <g:custom_label_3>38,40 EUR</g:custom_label_3>
 </item>
@@ -2696,7 +2696,7 @@
 <g:google_product_category>Apparel &amp; Accessories &gt; Clothing &gt; Dresses</g:google_product_category>
 <g:inventory>2</g:inventory>
 <g:custom_label_0>new</g:custom_label_0>
-<g:custom_label_1>featured</g:custom_label_1>
+<g:custom_label_1 />
 <g:custom_label_2 />
 <g:custom_label_3>38,40 EUR</g:custom_label_3>
 </item>
