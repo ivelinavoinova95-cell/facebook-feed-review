@@ -3,12 +3,12 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 183,
-  "feed_product_count": 143,
+  "native_product_count": 182,
+  "feed_product_count": 142,
   "one_available_variant_count": 81,
-  "multiple_available_variants_count": 62,
+  "multiple_available_variants_count": 61,
   "one_available_size_count": 82,
-  "multiple_available_sizes_count": 61,
+  "multiple_available_sizes_count": 60,
   "issues": [],
   "products": [
     {
@@ -682,10 +682,9 @@
     },
     {
       "product_id": "160",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "L",
         "S"
       ],
       "available_variants": [
@@ -694,14 +693,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "S",
-            "Цвят": "Шампанско"
-          }
-        },
-        {
-          "variant_id": "1459",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "L",
             "Цвят": "Шампанско"
           }
         }
@@ -2149,24 +2140,6 @@
       "effective_price_eur": "12.60"
     },
     {
-      "product_id": "411",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "S"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "4676",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "S"
-          }
-        }
-      ],
-      "effective_price_eur": "35.00"
-    },
-    {
       "product_id": "466",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -3501,9 +3474,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-13T23:47:43.728919+00:00",
+  "checked_at_utc": "2026-12-14T14:04:27.121240+00:00",
   "source_sha256": {
-    "native": "0c1a7900d17258bf38628504874308a2ef895f6e163f756bcfbee44a6d5db7e7",
-    "facebook": "ae5a74fc6d1ad1a6832e130dbe8a9253f44a0619941f8694457cc56ebdb36fe9"
+    "native": "89f3504c8ecfbf426e4da9690f8a3bca4bd04a01367043937f0d1c965a812f61",
+    "facebook": "175ceac4aeb2f6ac78a05ab0e9ac2a9aedf1825916559be73ee143119e9ecc7b"
   }
 }
