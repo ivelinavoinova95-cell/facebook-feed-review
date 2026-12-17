@@ -1822,7 +1822,7 @@
       "available_variants": [
         {
           "variant_id": "2802",
-          "quantity": "3",
+          "quantity": "2",
           "parameters": {
             "Размер": "2XL",
             "Цвят": "Светло сив"
@@ -3988,9 +3988,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-17T05:52:07.962135+00:00",
+  "checked_at_utc": "2026-12-17T13:03:26.528958+00:00",
   "source_sha256": {
-    "native": "ebd69b3d394b4b9946363fc971bca45c5e27e35c20ac30deb174e81d37744148",
-    "facebook": "7165e589b5bc24a01b7d07e597c3e3462aeb89e90e586b031062d9d9e0a6200a"
+    "native": "a8ced4bfde3343c600b041695e7d08e2ba676e34267a11a9e62494e78e136670",
+    "facebook": "d5d4dc3efa3c19886bc807e9cf77603b0126b14193a400bd01e2d9d6227bb2f3"
   }
 }
