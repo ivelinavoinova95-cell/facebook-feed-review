@@ -3,11 +3,11 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 186,
-  "feed_product_count": 150,
-  "one_available_variant_count": 81,
+  "native_product_count": 183,
+  "feed_product_count": 147,
+  "one_available_variant_count": 78,
   "multiple_available_variants_count": 69,
-  "one_available_size_count": 82,
+  "one_available_size_count": 79,
   "multiple_available_sizes_count": 68,
   "issues": [
     {
@@ -2610,24 +2610,6 @@
       "effective_price_eur": "39.90"
     },
     {
-      "product_id": "578",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "14-15 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "6071",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "14-15 години"
-          }
-        }
-      ],
-      "effective_price_eur": "32.00"
-    },
-    {
       "product_id": "579",
       "available_variant_count": 5,
       "available_size_count": 5,
@@ -2795,14 +2777,13 @@
     },
     {
       "product_id": "605",
-      "available_variant_count": 5,
-      "available_size_count": 5,
+      "available_variant_count": 4,
+      "available_size_count": 4,
       "available_sizes": [
         "3-4 години",
         "4-5 години",
         "5-6 години",
-        "7-8 години",
-        "9-10 години"
+        "7-8 години"
       ],
       "available_variants": [
         {
@@ -2831,13 +2812,6 @@
           "quantity": "2",
           "parameters": {
             "Размер": "7-8 години"
-          }
-        },
-        {
-          "variant_id": "6345",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "9-10 години"
           }
         }
       ],
@@ -3097,31 +3071,13 @@
         },
         {
           "variant_id": "6483",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "4-5 години"
           }
         }
       ],
       "effective_price_eur": "21.20"
-    },
-    {
-      "product_id": "634",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "11-12 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "6557",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "11-12 години"
-          }
-        }
-      ],
-      "effective_price_eur": "26.60"
     },
     {
       "product_id": "637",
@@ -3190,24 +3146,6 @@
         }
       ],
       "effective_price_eur": "18.00"
-    },
-    {
-      "product_id": "643",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "9-10 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "6628",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "9-10 години"
-          }
-        }
-      ],
-      "effective_price_eur": "31.87"
     },
     {
       "product_id": "646",
@@ -3954,9 +3892,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-18T05:22:28.472446+00:00",
+  "checked_at_utc": "2026-12-18T12:45:10.157310+00:00",
   "source_sha256": {
-    "native": "b09e35d32e722b19d247dd6761a764a2172d82e66f4eea915994997371fec8c1",
-    "facebook": "06038f7af0db300b3679b173d0f9a19d44cb5a943f9b70529afde4b25e9e33ec"
+    "native": "859aa2a0aa910bfed53a35f9ae91c096c591467c17c3d67558690bdd724781a1",
+    "facebook": "fce24548a47248557c52118dc98ff937bdbd98c5756308a8cff2d7f95ae256e9"
   }
 }
