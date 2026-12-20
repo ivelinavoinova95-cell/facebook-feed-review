@@ -3876,9 +3876,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-20T20:05:06.139860+00:00",
+  "checked_at_utc": "2026-12-20T23:34:02.964095+00:00",
   "source_sha256": {
-    "native": "7db4489ca323a874e348b783d4b32c30dbfcb56db3046271686efe8c454482a5",
+    "native": "333f0664606df1e0b70ec055f7e8aca5ffb4f3156882712850528e7fd5a8f876",
     "facebook": "5556cfd93fe84be765c3c26856e45a4bbf0e7d78a74fbefce19dd534a0c3bf34"
   }
 }
