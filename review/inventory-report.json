@@ -3,11 +3,11 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 182,
-  "feed_product_count": 146,
-  "one_available_variant_count": 78,
+  "native_product_count": 181,
+  "feed_product_count": 145,
+  "one_available_variant_count": 77,
   "multiple_available_variants_count": 68,
-  "one_available_size_count": 79,
+  "one_available_size_count": 78,
   "multiple_available_sizes_count": 67,
   "issues": [
     {
@@ -2558,24 +2558,6 @@
       "effective_price_eur": "38.40"
     },
     {
-      "product_id": "565",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "15-16 години"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "5976",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "15-16 години"
-          }
-        }
-      ],
-      "effective_price_eur": "31.87"
-    },
-    {
       "product_id": "570",
       "available_variant_count": 3,
       "available_size_count": 3,
@@ -2651,7 +2633,7 @@
         },
         {
           "variant_id": "6085",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "14 години"
           }
@@ -3073,12 +3055,11 @@
     },
     {
       "product_id": "637",
-      "available_variant_count": 4,
-      "available_size_count": 4,
+      "available_variant_count": 3,
+      "available_size_count": 3,
       "available_sizes": [
         "10 години",
         "12 години",
-        "14 години",
         "6 години"
       ],
       "available_variants": [
@@ -3101,13 +3082,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "12 години"
-          }
-        },
-        {
-          "variant_id": "6576",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "14 години"
           }
         }
       ],
@@ -3850,9 +3824,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-24T08:51:51.255459+00:00",
+  "checked_at_utc": "2026-12-24T17:16:12.018374+00:00",
   "source_sha256": {
-    "native": "f4af09dea1f5d5ec390e19b6187405031618561ad92db20196fdad88b1311bb0",
-    "facebook": "6cbc1192e72c9a4bd1e50527dbc9100d3a1ace6667787287922f2f6a1c1b8487"
+    "native": "cfae99cc927ea5bf994d894648f552a7cd0276509f0d98f49f91cb1b58e93f35",
+    "facebook": "5709da7ae2cf923ba1640b9a235daf99fa8ace239b583a1c52ddc57179850415"
   }
 }
