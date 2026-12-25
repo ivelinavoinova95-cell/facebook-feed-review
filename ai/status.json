@@ -3,7 +3,7 @@
   "product_count": 145,
   "active_sale_count": 47,
   "source_generation_age_known": false,
-  "built_at_utc": "2026-12-25T19:50:14.344168+00:00",
+  "built_at_utc": "2026-12-25T23:59:09.274105+00:00",
   "source_sha256": "5709da7ae2cf923ba1640b9a235daf99fa8ace239b583a1c52ddc57179850415",
   "output_sha256": "f1b5cdf89cf46a96fb34aeb358ce8e26b851747fc45f4272cac9f6e918488a74",
   "only_changed_field": "custom_label_3",
