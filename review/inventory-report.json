@@ -3019,7 +3019,7 @@
         },
         {
           "variant_id": "6476",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "9-10 години"
           }
@@ -3824,9 +3824,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-25T13:45:53.736790+00:00",
+  "checked_at_utc": "2026-12-25T19:50:14.479111+00:00",
   "source_sha256": {
-    "native": "cfae99cc927ea5bf994d894648f552a7cd0276509f0d98f49f91cb1b58e93f35",
+    "native": "ba741bfb4bbfff52958b5d989ccd5c43d59f2cf6d2690f8f4173895297483909",
     "facebook": "5709da7ae2cf923ba1640b9a235daf99fa8ace239b583a1c52ddc57179850415"
   }
 }
