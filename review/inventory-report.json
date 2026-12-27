@@ -991,7 +991,7 @@
       "available_variants": [
         {
           "variant_id": "2115",
-          "quantity": "4",
+          "quantity": "3",
           "parameters": {
             "Размер": "S"
           }
@@ -3293,10 +3293,9 @@
     },
     {
       "product_id": "735",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
-        "L",
         "M",
         "S"
       ],
@@ -3313,13 +3312,6 @@
           "quantity": "2",
           "parameters": {
             "Размер": "M"
-          }
-        },
-        {
-          "variant_id": "7083",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "L"
           }
         }
       ],
@@ -3633,7 +3625,7 @@
       "available_variants": [
         {
           "variant_id": "7456",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "S"
           }
@@ -3816,9 +3808,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-27T18:52:36.757677+00:00",
+  "checked_at_utc": "2026-12-27T23:53:53.499520+00:00",
   "source_sha256": {
-    "native": "e3e9e51c11eb4bdbfbd9fdedd8d0d2f1cb6b6daeaa334f78a71c7307aabfa0da",
-    "facebook": "4be096ee1300550abf25eb54abc6279356e7470f84f3940556783f56ff9e8d62"
+    "native": "50599d83edd827976a2a956e25b14a00fb26763ddb566d3139d06df1e492e788",
+    "facebook": "8eccf84e445a1c4708f09b06e9732e0207756871498d3e5e772eb1ccd439928c"
   }
 }
