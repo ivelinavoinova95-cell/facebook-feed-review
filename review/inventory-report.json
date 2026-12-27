@@ -3211,7 +3211,7 @@
       "available_variants": [
         {
           "variant_id": "7209",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "СТАНДАРТЕН S/M/L"
           }
@@ -3816,9 +3816,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-27T05:44:33.750382+00:00",
+  "checked_at_utc": "2026-12-27T13:15:53.156076+00:00",
   "source_sha256": {
-    "native": "419db3b75b370294200fae2a372a09060e12960e410f9abd2ddef30b22865a88",
-    "facebook": "5709da7ae2cf923ba1640b9a235daf99fa8ace239b583a1c52ddc57179850415"
+    "native": "e3e9e51c11eb4bdbfbd9fdedd8d0d2f1cb6b6daeaa334f78a71c7307aabfa0da",
+    "facebook": "4be096ee1300550abf25eb54abc6279356e7470f84f3940556783f56ff9e8d62"
   }
 }
