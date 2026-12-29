@@ -3,11 +3,11 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 180,
-  "feed_product_count": 144,
-  "one_available_variant_count": 76,
+  "native_product_count": 179,
+  "feed_product_count": 143,
+  "one_available_variant_count": 75,
   "multiple_available_variants_count": 68,
-  "one_available_size_count": 77,
+  "one_available_size_count": 76,
   "multiple_available_sizes_count": 67,
   "issues": [
     {
@@ -1098,24 +1098,6 @@
       "effective_price_eur": "17.40"
     },
     {
-      "product_id": "248",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "XL"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "2143",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "XL"
-          }
-        }
-      ],
-      "effective_price_eur": "31.00"
-    },
-    {
       "product_id": "251",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -1729,7 +1711,7 @@
           }
         }
       ],
-      "effective_price_eur": "9.90"
+      "effective_price_eur": "12.45"
     },
     {
       "product_id": "301",
@@ -3790,9 +3772,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-29T12:32:44.154056+00:00",
+  "checked_at_utc": "2026-12-29T21:12:34.920545+00:00",
   "source_sha256": {
-    "native": "9c7fb36b07d27259dac714d79cd0d134ffd8a0dbb550650d4ebcc493f425fe2e",
-    "facebook": "3e816ee5796b5f7dabf08f9a7571dd2db6539e5aff944480809c2311a0269d44"
+    "native": "075978bf9b4db8ec9682a3e7be73e063aad4af126caef1d0e29d054d08f99a29",
+    "facebook": "916e712ee89469053b211beaf264ca6e371a4520e5cb503a602991d78b78ffd5"
   }
 }
