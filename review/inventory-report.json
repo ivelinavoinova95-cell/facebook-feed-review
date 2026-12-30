@@ -6,10 +6,30 @@
   "native_product_count": 181,
   "feed_product_count": 145,
   "one_available_variant_count": 66,
-  "multiple_available_variants_count": 79,
+  "multiple_available_variants_count": 78,
   "one_available_size_count": 66,
-  "multiple_available_sizes_count": 79,
+  "multiple_available_sizes_count": 78,
   "issues": [
+    {
+      "product_id": "105",
+      "reason": "no_positive_variant_quantity"
+    },
+    {
+      "product_id": "105",
+      "reason": "unexpected_feed_availability"
+    },
+    {
+      "product_id": "115",
+      "reason": "unexpected_feed_availability"
+    },
+    {
+      "product_id": "526",
+      "reason": "unexpected_feed_availability"
+    },
+    {
+      "product_id": "599",
+      "reason": "unexpected_feed_availability"
+    },
     {
       "product_id": "799",
       "reason": "preorder_title_or_category"
@@ -149,14 +169,14 @@
       "available_variant_count": 1,
       "available_size_count": 1,
       "available_sizes": [
-        "1-2 години"
+        "92 (18–24 месеца)"
       ],
       "available_variants": [
         {
           "variant_id": "3989",
           "quantity": "1",
           "parameters": {
-            "Размер": "1-2 години"
+            "Размер": "92 (18–24 месеца)"
           }
         }
       ],
@@ -201,14 +221,14 @@
       "available_variant_count": 1,
       "available_size_count": 1,
       "available_sizes": [
-        "2-3 години"
+        "18 месеца"
       ],
       "available_variants": [
         {
           "variant_id": "3888",
           "quantity": "1",
           "parameters": {
-            "Размер": "2-3 години"
+            "Размер": "18 месеца"
           }
         }
       ],
@@ -234,223 +254,10 @@
     },
     {
       "product_id": "105",
-      "available_variant_count": 26,
-      "available_size_count": 3,
-      "available_sizes": [
-        "1-2 години",
-        "2-3 години",
-        "6 месеца"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "932",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "1"
-          }
-        },
-        {
-          "variant_id": "933",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "2"
-          }
-        },
-        {
-          "variant_id": "934",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "3"
-          }
-        },
-        {
-          "variant_id": "935",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "4"
-          }
-        },
-        {
-          "variant_id": "936",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "5"
-          }
-        },
-        {
-          "variant_id": "937",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "6"
-          }
-        },
-        {
-          "variant_id": "938",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "7"
-          }
-        },
-        {
-          "variant_id": "939",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "6 месеца",
-            "Цвят": "8"
-          }
-        },
-        {
-          "variant_id": "940",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "1"
-          }
-        },
-        {
-          "variant_id": "941",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "2"
-          }
-        },
-        {
-          "variant_id": "942",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "3"
-          }
-        },
-        {
-          "variant_id": "943",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "4"
-          }
-        },
-        {
-          "variant_id": "944",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "5"
-          }
-        },
-        {
-          "variant_id": "945",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "6"
-          }
-        },
-        {
-          "variant_id": "946",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "7"
-          }
-        },
-        {
-          "variant_id": "947",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "1-2 години",
-            "Цвят": "8"
-          }
-        },
-        {
-          "variant_id": "949",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "1"
-          }
-        },
-        {
-          "variant_id": "950",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "2"
-          }
-        },
-        {
-          "variant_id": "951",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "3"
-          }
-        },
-        {
-          "variant_id": "952",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "4"
-          }
-        },
-        {
-          "variant_id": "953",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "5"
-          }
-        },
-        {
-          "variant_id": "954",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "6"
-          }
-        },
-        {
-          "variant_id": "955",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "7"
-          }
-        },
-        {
-          "variant_id": "956",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "8"
-          }
-        },
-        {
-          "variant_id": "957",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "9"
-          }
-        },
-        {
-          "variant_id": "958",
-          "quantity": "1",
-          "parameters": {
-            "Деца години": "2-3 години",
-            "Цвят": "10"
-          }
-        }
-      ],
+      "available_variant_count": 0,
+      "available_size_count": 0,
+      "available_sizes": [],
+      "available_variants": [],
       "effective_price_eur": "2.56"
     },
     {
@@ -526,14 +333,14 @@
       "available_variant_count": 1,
       "available_size_count": 1,
       "available_sizes": [
-        "XL"
+        "42"
       ],
       "available_variants": [
         {
-          "variant_id": "3775",
+          "variant_id": "3772",
           "quantity": "1",
           "parameters": {
-            "Размер": "XL"
+            "Размер": "42"
           }
         }
       ],
@@ -541,25 +348,33 @@
     },
     {
       "product_id": "116",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 3,
+      "available_size_count": 3,
       "available_sizes": [
-        "2XL",
-        "S"
+        "38",
+        "42",
+        "46"
       ],
       "available_variants": [
+        {
+          "variant_id": "3751",
+          "quantity": "1",
+          "parameters": {
+            "Размер": "42"
+          }
+        },
         {
           "variant_id": "3757",
           "quantity": "1",
           "parameters": {
-            "Размер": "2XL"
+            "Размер": "46"
           }
         },
         {
           "variant_id": "3763",
           "quantity": "1",
           "parameters": {
-            "Размер": "S"
+            "Размер": "38"
           }
         }
       ],
@@ -567,33 +382,25 @@
     },
     {
       "product_id": "117",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
-        "2XL",
-        "3XL",
-        "L"
+        "42",
+        "46"
       ],
       "available_variants": [
         {
           "variant_id": "3734",
           "quantity": "1",
           "parameters": {
-            "Размер": "L"
+            "Размер": "42"
           }
         },
         {
           "variant_id": "3740",
           "quantity": "1",
           "parameters": {
-            "Размер": "2XL"
-          }
-        },
-        {
-          "variant_id": "3743",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "3XL"
+            "Размер": "46"
           }
         }
       ],
@@ -604,14 +411,14 @@
       "available_variant_count": 1,
       "available_size_count": 1,
       "available_sizes": [
-        "2XL"
+        "46"
       ],
       "available_variants": [
         {
           "variant_id": "3714",
           "quantity": "1",
           "parameters": {
-            "Размер": "2XL"
+            "Размер": "46"
           }
         }
       ],
@@ -836,18 +643,18 @@
       "available_variant_count": 1,
       "available_size_count": 1,
       "available_sizes": [
-        "S"
+        "M"
       ],
       "available_variants": [
         {
-          "variant_id": "1823",
+          "variant_id": "1824",
           "quantity": "1",
           "parameters": {
-            "Размер": "S"
+            "Размер": "M"
           }
         }
       ],
-      "effective_price_eur": "65.85"
+      "effective_price_eur": "83.85"
     },
     {
       "product_id": "232",
@@ -947,11 +754,10 @@
     },
     {
       "product_id": "244",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
         "L",
-        "M",
         "S"
       ],
       "available_variants": [
@@ -960,13 +766,6 @@
           "quantity": "2",
           "parameters": {
             "Размер": "S"
-          }
-        },
-        {
-          "variant_id": "2125",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "M"
           }
         },
         {
@@ -1035,21 +834,13 @@
     },
     {
       "product_id": "256",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
-        "3-4 години",
         "4-5 години",
         "5-6 години"
       ],
       "available_variants": [
-        {
-          "variant_id": "3257",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "3-4 години"
-          }
-        },
         {
           "variant_id": "3260",
           "quantity": "1",
@@ -1062,6 +853,24 @@
           "quantity": "1",
           "parameters": {
             "Размер": "5-6 години"
+          }
+        }
+      ],
+      "effective_price_eur": "28.00"
+    },
+    {
+      "product_id": "258",
+      "available_variant_count": 1,
+      "available_size_count": 1,
+      "available_sizes": [
+        "4-5 години"
+      ],
+      "available_variants": [
+        {
+          "variant_id": "3241",
+          "quantity": "1",
+          "parameters": {
+            "Размер": "4-5 години"
           }
         }
       ],
@@ -1199,11 +1008,10 @@
     },
     {
       "product_id": "270",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
         "L",
-        "M",
         "S"
       ],
       "available_variants": [
@@ -1212,13 +1020,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "S"
-          }
-        },
-        {
-          "variant_id": "2238",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "M"
           }
         },
         {
@@ -1435,10 +1236,9 @@
     },
     {
       "product_id": "282",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
-        "L",
         "M",
         "S"
       ],
@@ -1455,13 +1255,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "M"
-          }
-        },
-        {
-          "variant_id": "2287",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "L"
           }
         }
       ],
@@ -1657,10 +1450,9 @@
     },
     {
       "product_id": "289",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
-        "L",
         "M",
         "S"
       ],
@@ -1677,13 +1469,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "M"
-          }
-        },
-        {
-          "variant_id": "2315",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "L"
           }
         }
       ],
@@ -1769,12 +1554,28 @@
     },
     {
       "product_id": "306",
-      "available_variant_count": 1,
-      "available_size_count": 1,
+      "available_variant_count": 3,
+      "available_size_count": 3,
       "available_sizes": [
-        "2XL"
+        "2XL",
+        "M",
+        "S"
       ],
       "available_variants": [
+        {
+          "variant_id": "2413",
+          "quantity": "1",
+          "parameters": {
+            "Размер": "S"
+          }
+        },
+        {
+          "variant_id": "2414",
+          "quantity": "1",
+          "parameters": {
+            "Размер": "M"
+          }
+        },
         {
           "variant_id": "3219",
           "quantity": "1",
@@ -1873,7 +1674,7 @@
       "available_variant_count": 2,
       "available_size_count": 2,
       "available_sizes": [
-        "2-3 години",
+        "1-2 години",
         "5-6 години"
       ],
       "available_variants": [
@@ -1881,7 +1682,7 @@
           "variant_id": "3911",
           "quantity": "1",
           "parameters": {
-            "Размер": "2-3 години"
+            "Размер": "1-2 години"
           }
         },
         {
@@ -2020,11 +1821,10 @@
     },
     {
       "product_id": "388",
-      "available_variant_count": 3,
-      "available_size_count": 3,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
         "L",
-        "M",
         "S"
       ],
       "available_variants": [
@@ -2033,13 +1833,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "S"
-          }
-        },
-        {
-          "variant_id": "4453",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "M"
           }
         },
         {
@@ -2098,11 +1891,10 @@
     },
     {
       "product_id": "410",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "5-6 години",
-        "6-7 години"
+        "5-6 години"
       ],
       "available_variants": [
         {
@@ -2110,13 +1902,6 @@
           "quantity": "1",
           "parameters": {
             "Размер": "5-6 години"
-          }
-        },
-        {
-          "variant_id": "4667",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "6-7 години"
           }
         }
       ],
@@ -2185,24 +1970,6 @@
       "effective_price_eur": "19.77"
     },
     {
-      "product_id": "488",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "15 месеца"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "5305",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "15 месеца"
-          }
-        }
-      ],
-      "effective_price_eur": "18.00"
-    },
-    {
       "product_id": "500",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -2243,14 +2010,14 @@
       "available_variant_count": 1,
       "available_size_count": 1,
       "available_sizes": [
-        "1-2 години"
+        "12-18 месеца"
       ],
       "available_variants": [
         {
-          "variant_id": "5621",
+          "variant_id": "7859",
           "quantity": "1",
           "parameters": {
-            "Размер": "1-2 години"
+            "Размер": "12-18 месеца"
           }
         }
       ],
@@ -2292,7 +2059,7 @@
       "available_variants": [
         {
           "variant_id": "5635",
-          "quantity": "2",
+          "quantity": "1",
           "parameters": {
             "Размер": "1-2 години"
           }
@@ -2377,46 +2144,46 @@
       "available_variant_count": 5,
       "available_size_count": 5,
       "available_sizes": [
-        "10 години",
-        "12 години",
-        "14 години",
-        "6 години",
-        "8 години"
+        "11-12 години",
+        "13-14 години",
+        "5-6 години",
+        "7-8 години",
+        "9-10 години"
       ],
       "available_variants": [
         {
           "variant_id": "5830",
           "quantity": "1",
           "parameters": {
-            "Размер": "6 години"
+            "Размер": "5-6 години"
           }
         },
         {
           "variant_id": "5833",
           "quantity": "1",
           "parameters": {
-            "Размер": "8 години"
+            "Размер": "7-8 години"
           }
         },
         {
           "variant_id": "5836",
           "quantity": "1",
           "parameters": {
-            "Размер": "10 години"
+            "Размер": "9-10 години"
           }
         },
         {
           "variant_id": "5839",
           "quantity": "1",
           "parameters": {
-            "Размер": "12 години"
+            "Размер": "11-12 години"
           }
         },
         {
           "variant_id": "5842",
           "quantity": "1",
           "parameters": {
-            "Размер": "14 години"
+            "Размер": "13-14 години"
           }
         }
       ],
@@ -2657,46 +2424,46 @@
       "available_variant_count": 5,
       "available_size_count": 5,
       "available_sizes": [
-        "10 години",
-        "12 години",
-        "14 години",
-        "6 години",
-        "8 години"
+        "11-12 години",
+        "13-14 години",
+        "5-6 години",
+        "7-8 години",
+        "9-10 години"
       ],
       "available_variants": [
         {
           "variant_id": "6073",
           "quantity": "2",
           "parameters": {
-            "Размер": "6 години"
+            "Размер": "5-6 години"
           }
         },
         {
           "variant_id": "6076",
           "quantity": "2",
           "parameters": {
-            "Размер": "8 години"
+            "Размер": "7-8 години"
           }
         },
         {
           "variant_id": "6079",
           "quantity": "2",
           "parameters": {
-            "Размер": "10 години"
+            "Размер": "9-10 години"
           }
         },
         {
           "variant_id": "6082",
           "quantity": "2",
           "parameters": {
-            "Размер": "12 години"
+            "Размер": "11-12 години"
           }
         },
         {
           "variant_id": "6085",
           "quantity": "1",
           "parameters": {
-            "Размер": "14 години"
+            "Размер": "13-14 години"
           }
         }
       ],
@@ -2759,14 +2526,14 @@
       "available_variant_count": 1,
       "available_size_count": 1,
       "available_sizes": [
-        "1-2 години"
+        "80 см"
       ],
       "available_variants": [
         {
           "variant_id": "6206",
           "quantity": "1",
           "parameters": {
-            "Размер": "1-2 години"
+            "Размер": "80 см"
           }
         }
       ],
@@ -2774,17 +2541,25 @@
     },
     {
       "product_id": "596",
-      "available_variant_count": 1,
-      "available_size_count": 1,
+      "available_variant_count": 2,
+      "available_size_count": 2,
       "available_sizes": [
-        "1-2 години"
+        "80 см",
+        "92 (18–24 месеца)"
       ],
       "available_variants": [
         {
-          "variant_id": "6220",
+          "variant_id": "7862",
           "quantity": "1",
           "parameters": {
-            "Размер": "1-2 години"
+            "Размер": "92 (18–24 месеца)"
+          }
+        },
+        {
+          "variant_id": "7865",
+          "quantity": "1",
+          "parameters": {
+            "Размер": "80 см"
           }
         }
       ],
@@ -2810,20 +2585,12 @@
     },
     {
       "product_id": "599",
-      "available_variant_count": 2,
-      "available_size_count": 2,
+      "available_variant_count": 1,
+      "available_size_count": 1,
       "available_sizes": [
-        "3-4 години",
         "4-5 години"
       ],
       "available_variants": [
-        {
-          "variant_id": "6249",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "3-4 години"
-          }
-        },
         {
           "variant_id": "6252",
           "quantity": "1",
@@ -3125,30 +2892,30 @@
       "available_variant_count": 3,
       "available_size_count": 3,
       "available_sizes": [
-        "10 години",
-        "12 години",
-        "6 години"
+        "11-12 години",
+        "5-6 години",
+        "9-10 години"
       ],
       "available_variants": [
         {
           "variant_id": "6564",
           "quantity": "1",
           "parameters": {
-            "Размер": "6 години"
+            "Размер": "5-6 години"
           }
         },
         {
           "variant_id": "6570",
           "quantity": "1",
           "parameters": {
-            "Размер": "10 години"
+            "Размер": "9-10 години"
           }
         },
         {
           "variant_id": "6573",
           "quantity": "1",
           "parameters": {
-            "Размер": "12 години"
+            "Размер": "11-12 години"
           }
         }
       ],
@@ -3951,9 +3718,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-30T11:52:42.487930+00:00",
+  "checked_at_utc": "2026-12-30T23:31:49.953798+00:00",
   "source_sha256": {
-    "native": "9f0c517f78a61ab743a9cc6e67f907ac418ec06c4c2d7b3d585cd240d903846c",
-    "facebook": "926ffa80133fd861c55958c1a4798a7e637f013c60678c49ad801411ff73148b"
+    "native": "523ac959419eb0f0468e9948ba56fdf6a05294bd31464aaeb3c0048bf1d69d90",
+    "facebook": "4282e1426f9b48d192e2603539d0537c9e94d64cf1d22e100f1fe80019d575f6"
   }
 }
