@@ -3,7 +3,7 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 185,
+  "native_product_count": 181,
   "feed_product_count": 145,
   "one_available_variant_count": 66,
   "multiple_available_variants_count": 79,
@@ -3951,9 +3951,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-30T02:41:39.588752+00:00",
+  "checked_at_utc": "2026-12-30T11:52:42.487930+00:00",
   "source_sha256": {
-    "native": "47a3a7e398486a97a72897a48da56416681e89cd8e19cd8bc4d6ede2a5fdcb5f",
+    "native": "9f0c517f78a61ab743a9cc6e67f907ac418ec06c4c2d7b3d585cd240d903846c",
     "facebook": "926ffa80133fd861c55958c1a4798a7e637f013c60678c49ad801411ff73148b"
   }
 }
