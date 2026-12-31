@@ -3,33 +3,13 @@
   "ready_for_meta_import": false,
   "source_generation_age_known": false,
   "meta_snapshot_supplied": false,
-  "native_product_count": 181,
-  "feed_product_count": 145,
+  "native_product_count": 180,
+  "feed_product_count": 144,
   "one_available_variant_count": 66,
   "multiple_available_variants_count": 78,
   "one_available_size_count": 66,
   "multiple_available_sizes_count": 78,
   "issues": [
-    {
-      "product_id": "105",
-      "reason": "no_positive_variant_quantity"
-    },
-    {
-      "product_id": "105",
-      "reason": "unexpected_feed_availability"
-    },
-    {
-      "product_id": "115",
-      "reason": "unexpected_feed_availability"
-    },
-    {
-      "product_id": "526",
-      "reason": "unexpected_feed_availability"
-    },
-    {
-      "product_id": "599",
-      "reason": "unexpected_feed_availability"
-    },
     {
       "product_id": "799",
       "reason": "preorder_title_or_category"
@@ -251,14 +231,6 @@
         }
       ],
       "effective_price_eur": "21.48"
-    },
-    {
-      "product_id": "105",
-      "available_variant_count": 0,
-      "available_size_count": 0,
-      "available_sizes": [],
-      "available_variants": [],
-      "effective_price_eur": "2.56"
     },
     {
       "product_id": "106",
@@ -1970,6 +1942,24 @@
       "effective_price_eur": "19.77"
     },
     {
+      "product_id": "488",
+      "available_variant_count": 1,
+      "available_size_count": 1,
+      "available_sizes": [
+        "12 месеца"
+      ],
+      "available_variants": [
+        {
+          "variant_id": "5299",
+          "quantity": "1",
+          "parameters": {
+            "Размер": "12 месеца"
+          }
+        }
+      ],
+      "effective_price_eur": "18.00"
+    },
+    {
       "product_id": "500",
       "available_variant_count": 1,
       "available_size_count": 1,
@@ -2004,24 +1994,6 @@
         }
       ],
       "effective_price_eur": "18.20"
-    },
-    {
-      "product_id": "526",
-      "available_variant_count": 1,
-      "available_size_count": 1,
-      "available_sizes": [
-        "12-18 месеца"
-      ],
-      "available_variants": [
-        {
-          "variant_id": "7859",
-          "quantity": "1",
-          "parameters": {
-            "Размер": "12-18 месеца"
-          }
-        }
-      ],
-      "effective_price_eur": "21.00"
     },
     {
       "product_id": "527",
@@ -3718,9 +3690,9 @@
       "effective_price_eur": "28.00"
     }
   ],
-  "checked_at_utc": "2026-12-31T01:02:56.231078+00:00",
+  "checked_at_utc": "2026-12-31T09:25:48.904734+00:00",
   "source_sha256": {
-    "native": "523ac959419eb0f0468e9948ba56fdf6a05294bd31464aaeb3c0048bf1d69d90",
-    "facebook": "4282e1426f9b48d192e2603539d0537c9e94d64cf1d22e100f1fe80019d575f6"
+    "native": "c1e9f54bae8e442f978d77ef206722b1fbb9a39afd90b0b4f080f5b6122c4f15",
+    "facebook": "8597dafbfd192a8db4566c91b767288503b5bf04a1b5e2cbf9c8c051fbb54227"
   }
 }
